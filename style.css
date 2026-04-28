@@ -1,0 +1,22 @@
+body{
+    font-family: Arial;
+    background-color: #29d4b8;
+    padding: 20px;
+    margin: o;
+}
+h1{
+    color: palevioletred;
+}
+.product{
+    background: white;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+}
+button{
+    background: #f3d632; /*button color */
+    color: white; /*text color*/
+    border: none; /*remove border*/
+    padding: 5px; /*spacing*/
+    cursor: pointer; /*pointer on hover */
+}
